@@ -154,4 +154,11 @@ Beim 8-fach-Umschalter sind alle Pins belegt. Der 6-fach braucht Pin 3 und 4 bis
 
 ## Lizenz
 
-MIT, siehe `LICENSE`. Die Bibliothek TFT_eSPI unter `libraries/TFT_eSPI` hat ihre eigene Lizenz (`license.txt`).
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)** — siehe [`LICENSE`](LICENSE).
+
+**Erlaubt:** privater und Hobby-Nachbau, Amateurfunk-Nutzung, Anpassungen und Weiterentwicklung ohne kommerzielle Absicht.  
+**Nicht erlaubt:** die Software nutzen oder weitergeben, um damit Geld zu verdienen (Verkauf, bezahlte Dienste, kommerzielle Produkte usw.).
+
+Copyright (c) 2026 Patric Elsen DF7ZZ.
+
+Die Bibliothek TFT_eSPI unter `libraries/TFT_eSPI` hat ihre eigene Lizenz (`license.txt`) und ist davon unberührt.
